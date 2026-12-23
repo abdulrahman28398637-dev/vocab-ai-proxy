@@ -1,0 +1,7 @@
+name = "vocab-ai-proxy"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+MODEL = "gemini-3.5-flash-lite"
+DAILY_LIMIT = "60"
