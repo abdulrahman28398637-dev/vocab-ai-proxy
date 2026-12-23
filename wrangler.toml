@@ -5,3 +5,7 @@ compatibility_date = "2026-12-01"
 [vars]
 MODEL = "gemini-3.5-flash-lite"
 DAILY_LIMIT = "60"
+
+[[kv_namespaces]]
+binding = "CODES"
+id = "3c4679479f644ea4a40031394ffe4e96"
